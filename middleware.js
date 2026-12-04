@@ -1,4 +1,3 @@
-// আপনার সর্বোচ্চ ১০টি লিংক সরাসরি এখানে রাখুন
 const links = [
   "https://www.google.com",
   "https://www.youtube.com",
@@ -6,7 +5,8 @@ const links = [
 ];
 
 export const config = {
-  matcher: '/:path*',
+  // '/:path+' মানে হলো মেইন ডোমেইন (/) বাদে অন্য যেকোনো পাথ (যেমন /abc, /123)
+  matcher: '/:path+',
 };
 
 export default function middleware(request) {
