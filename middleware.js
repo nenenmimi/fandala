@@ -5,8 +5,10 @@ const links = [
 ];
 
 export const config = {
-  // '/:path+' মানে হলো মেইন ডোমেইন (/) বাদে অন্য যেকোনো পাথ (যেমন /abc, /123)
-  matcher: '/:path+',
+  // মেইন ডোমেইন (/) এবং favicon.ico বাদে বাকি সব পাথে কাজ করবে
+  matcher: [
+    '/((?!favicon.ico|robots.txt).+)',
+  ],
 };
 
 export default function middleware(request) {
